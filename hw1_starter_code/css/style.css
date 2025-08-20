@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.5rem;
+}
+
+header {
+  background-color: #808080;
+}
+
+nav {
+  background-color: #969595;
+}
+
+nav ul {
+  display: table;
+  width: 100%;
+}
+
+nav ul li {
+  display: table-cell;
+  /* padding: 0 2rem; */
+  width: 33%;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #000;
+}
+nav ul li a:hover {
+  color: #434242;
+}
+
+main {
+  background-color: #f5f5dc;
+  font-size: 1.5rem;
+}
+
+footer {
+  background-color: #969595;
+}
+
+h1 {
+  text-align: center;
+}
+
+p {
+  line-height: 3rem;
+}
